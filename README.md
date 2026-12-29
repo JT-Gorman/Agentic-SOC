@@ -11,7 +11,7 @@ The goal of this project is to deliver a system that will detect an attack, open
 ## Project Outline
 The project will be broken down into 8 phases
 
-## Phase 0: Plan and Setup
+### Phase 0: Plan and Setup
 1. Create a Github repo with folders for docs, diagrams, rules, workflows, prompts, and evals
 2. Write a README that states the goal in three sentences or less
 3. Draw a first disagram of the flow: endpoint => SIEM => automation => case => AI agent => human approval
