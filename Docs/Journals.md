@@ -22,7 +22,10 @@
 - Wrote down the project goal\
 - Created the first diagram and documented it under the Diagrams folder\
 
-**What broke and how I fixed it:** Nothing yet\
-**What I learned:** How to add line breaks and create folders in Github\
-**Screenshots and commits:** None yet\
+**What broke and how I fixed it:** Nothing yet
+
+**What I learned:** How to add line breaks and create folders in Github
+
+**Screenshots and commits:** None yet
+
 **Next step:** Continue with Phase 1. I am not worried about the hardware part as I already have proxmox setup in my homelab. I am going to budget for API usage adhoc. I do not know how much API usage costs but will budget once I get there.
