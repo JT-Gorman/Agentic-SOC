@@ -16,10 +16,12 @@
 - State the project goal
 - Create first diagram
 - Set monthly spending limit for API use\
+
 **What I did:**
 - Created the repo: folders + docs\
 - Wrote down the project goal\
 - Created the first diagram and documented it under the Diagrams folder\
+
 **What broke and how I fixed it:** Nothing yet\
 **What I learned:** How to add line breaks and create folders in Github\
 **Screenshots and commits:** None yet\
