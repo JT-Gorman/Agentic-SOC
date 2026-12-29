@@ -17,4 +17,9 @@ The project will be broken down into 8 phases
 3. Draw a first disagram of the flow: endpoint => SIEM => automation => case => AI agent => human approval
 4. Set monthly spending limit for hardware and API use
 
- 
+ ### Phase 1: Get hardware and a hypervisor
+1.  Get one computer with virtualization support. Aim for 32 GB of RAM and 500 GB of SSD. With 16 GB, run fewer VMs at once and use a cloud AI model.
+2.  Install Proxmox VE on it.
+3.  Create an isolated virtual network for the lab, with a firewall VM such as OPNsense controlling internet access.
+Done when: a test VM reaches the internet but not your home devices.
+Publish: your hardware list, cost and network diagram.
