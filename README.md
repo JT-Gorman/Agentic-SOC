@@ -6,7 +6,7 @@ This repo will document my first security home lab project. I will put the steps
 This this is my first ever agentic SOC, I created the project outline using Claude. I did not want to use a YouTube video as my main source as I feel that would not be the best outcome for my learning and would more so feel like a tutorial. Instead, I used Claude to create a project outline for someone with no lab, no VMs, and no tools installed.
 
 ## Project Goal
-The goal of this project is to deliver a system that will detect an attack, open a case, have an AI agent investigate, then wait for human approval before acting.
+The goal of this project is to deliver a system that will detect an attack, open a case, have an AI agent investigate, then wait for human approval before acting. 
 
 ## Project Outline
 The project will be broken down into 8 phases
